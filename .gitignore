@@ -1,0 +1,12 @@
+# Ocultar a chave de API e configurações locais
+.env
+config.json
+
+# Pastas do ambiente virtual do Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Arquivos de log locais (opcional, se não quiser subir o mock)
+# mock_firewall.log
