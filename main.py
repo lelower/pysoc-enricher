@@ -2,7 +2,7 @@ import re
 import requests
 from pathlib import Path
 
-# Substitua o texto abaixo pela chave que você copiou do site do AbuseIPDB
+# Substitua o texto abaixo pela chave que você copiou do site do AbuseIPDB!
 MINHA_API_KEY = "4a86dab5bb6b9eeff68374c2918e98f6810f78589c5160b90194610cfa3b26b1bc0a136e6ef4ffb3"
 
 def extrair_ips(arquivo_log):
